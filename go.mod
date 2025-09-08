@@ -1,4 +1,4 @@
-module github.com/akhilsharma/todo
+module github.com/AKAL0L/todo
 
 go 1.25.0
 
